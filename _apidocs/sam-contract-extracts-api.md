@@ -46,6 +46,7 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
             The date on the .ZIP file matches the date
             on the .CSV file inside.
           </li>
+          <li>Fields are delimited by <code>@!@</code>.</li>
           <li>These files contain Public Contract Award data.</li>
           <li>
             <b>File Naming Convention - Daily ASCII:</b>
@@ -78,6 +79,7 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
             The date on the .ZIP file matches the date
             on the .CSV file inside.
           </li>
+          <li>Fields are delimited by <code>@!@</code>.</li>
           <li>These files contain Non-Public Contract Award data.</li>
           <li>
             <b>File Naming Convention - Daily ASCII:</b>
@@ -332,6 +334,6 @@ I am creating/editing a System Account and have submitted my account in alpha.sa
 
 | Date | Version | Description |
 | --- | --- | --- |
-| 11/XX/2026 | v1.0 | Base Version |
+| 12/15/2026 | v1.0 | Base Version |
 
 <p><small><a href="#">Back to top</a></small></p>
