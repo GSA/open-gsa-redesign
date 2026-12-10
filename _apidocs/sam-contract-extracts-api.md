@@ -35,7 +35,7 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
       <td><b>Daily Public Extracts</b></td>
       <td>
         <ul>
-          <li>Produced every day. Check after 8 AM Eastern time.</li>
+          <li>Produced every day. Check after 11 AM Eastern time.</li>
           <li>
             The date on the .ZIP file matches the date when
             the file was generated.
@@ -68,7 +68,7 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
       <td><b>Daily Non-Public Extracts</b></td>
       <td>
         <ul>
-          <li>Produced every day. Check after 8 AM Eastern time.</li>
+          <li>Produced every day. Check after 11 AM Eastern time.</li>
           <li>
             The date on the .ZIP file matches the date when
             the file was generated.
@@ -171,59 +171,92 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
 <summary><strong>Query String Parameters</strong></summary>
 
 The Extracts Download API offers several optional search parameters.
-
-| Parameter Name | Description |
-| --- | --- |
-| api_key | Required to identify and validate API users and their role-based access. |
-| fileName | Must be used on its own. Allows users to provide the extract file name. Example: `Contract_Award_Public_Extract_20261027.ZIP`. |
-| fileType | Must be used if fileName is not specified. Permitted value: `CONTRACT`. |
-| sensitivity | Must not be used with fileName. Default: `PUBLIC`. Permitted values: `PUBLIC`, `NON-PUBLIC`. |
-| frequency | Specifies the extract frequency. Default: `DAILY`. Permitted value: `DAILY`. |
-| charset | Specifies the extract character set. Default: `ASCII`. Permitted values: `ASCII`, `UTF8`, `UTF-8`. Not applicable to the CONTRACT file type. |
-| date | Specifies the extract date. Format: `MM/DD/YYYY`. Default: most recent date. Example: `10/27/2026`. |
-| version | Specifies the extract version. Default: `V1`. Permitted value: `V1`. |
+<table>
+<tr>
+<th style="background-color: #f1f1f1;"><b>Parameter Name</b></th>
+<th style="background-color: #f1f1f1;"><b>Description</b></th>
+</tr>
+<tr>
+<td>api_key</td>
+<td>Required to identify and validate API users and their role-based access.<br />
+</td>
+<td>fileName</td>
+<td>Must be used on its own. Allows users to provide the extract file name. Example: `Contract_Award_Public_Extract_20261027.ZIP`.<br />
+</td>
+</td>
+<td>fileType</td>
+<td>Must be used if fileName is not specified. Permitted value: `CONTRACT`. <br />
+</td>
+</td>
+<td>sensitivity</td>
+<td>Must not be used with fileName. Default: `PUBLIC`. Permitted values: `PUBLIC`, `NON-PUBLIC`.<br />
+</td>
+</td>
+<td>frequency</td>
+<td>Specifies the extract frequency. Default: `DAILY`. Permitted value: `DAILY`. <br />
+</td> 
+</td>
+<td>charset</td>
+<td>Specifies the extract character set. Default: `ASCII`. Permitted values: `ASCII`, `UTF8`, `UTF-8`. Not applicable to the CONTRACT file type. <br />
+</td> 
+<td>date</td>
+<td>Specifies the extract date. Format: `MM/DD/YYYY`. Default: most recent date. Example: `10/27/2026`. <br />
+</td> 
+<td>version</td>
+<td>Specifies the extract version. Default: `V1`. Permitted value: `V1`. <br />
+</td>   
+</tr>  
 
 </details>
 
 <details>
 <summary><strong>Extract Mapping Document and Layouts</strong></summary>
 
-**Please refer to the following:**
-
-* **Public extract layout:** [Public Extract Layout](http://test)
-* **Non-Public extract layout:** [Non-Public Extract Layout](http://test)
+<li><b>Please refer to the following:</b></li>
+<ul>
+<li><b>Public extract layout:</b><br> 
+<a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Public_Extract_20261209.zip">Public extract layout</a><br>
+</li>
+<li><b>Non-Public extract layout:</b><br> 
+<a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public extract layout</a><br>
+</li>
+</ul>
 
 </details>
 
 <details>
 <summary><strong>Sample Extract File Names</strong></summary>
-
-* **Public Extract files:**
-  * `Contract_Award_Public_Extract_20261027.ZIP`
-* **Non-Public Extract files:**
-  * `Contract_Award_Non_Public_Extract_20261027.ZIP`
-
+<ul>
+<li><b>Public Extract files:</b></li>
+<ul> 
+  <li>Contract_Award_Public_Extract_20261027.ZIP</li>
+</ul>
+<li><b>Non-Public Extract files:</b></li>
+<ul> 
+  <li>Contract_Award_Non_Public_Extract_20261027.ZIP</li>
+</ul>
 </details>
 
 <details>
 <summary><strong>Extract Download API Sample Requests</strong></summary>
-
-**Public Extract - By File Name:**
-
-    https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Public_Extract_20261027.ZIP
-
-**Public Extract - By Parameters:**
-
-    https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=PUBLIC&frequency=DAILY
-
-**Non-Public Extract - By File Name:**
-
-    https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Non_Public_Extract_20261027.ZIP
-
-**Non-Public Extract - By Parameters:**
-
-    https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=NON-PUBLIC&date=10/27/2026
-
+<ul>
+<li><b>Public Extract - By File Name:</b></li>
+<ul> 
+  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Public_Extract_20261027.ZIP</li>
+</ul>
+<li><b>Public Extract - By Parameters:</b></li>
+<ul> 
+  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=PUBLIC&frequency=DAILY</li>
+</ul>
+<li><b>Non-Public Extract - By File Name:</b></li>
+<ul> 
+  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Non_Public_Extract_20261027.ZIP</li>
+</ul>
+<li><b>Non-Public Extract - By Parameters:</b></li>
+<ul> 
+  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=NON-PUBLIC&date=10/27/2026</li>
+</ul>
+</ul>
 </details>
 
 <p><small><a href="#">Back to top</a></small></p>
