@@ -206,7 +206,7 @@ The Extracts Download API offers several optional search parameters.
 <td>Specifies the extract version. Default: `V1`. Permitted value: `V1`. <br />
 </td>   
 </tr>  
-
+</table>
 </details>
 
 <details>
