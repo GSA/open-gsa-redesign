@@ -262,13 +262,8 @@ The Extracts Download API offers several optional search parameters.
 <p><small><a href="#">Back to top</a></small></p>
 
 ## OpenAPI Specification File
-
-You can view the full details of this API in the OpenAPI Specification file.
-
-<!-- TODO: Replace with the correct Contract Award Extracts OpenAPI specification URL. -->
-
-**OpenAPI specification link:** Pending confirmation.
-
+You can view the full details of this API's in the OpenAPI Specification file available here:<br>
+<a href="v1/openapi.yaml">Open API specification file for the Contract Award Extracts API</a
 <p><small><a href="#">Back to top</a></small></p>
 
 ## Sample Extract Files
