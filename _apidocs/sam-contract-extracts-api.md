@@ -241,9 +241,9 @@ You can view the full details of this API in the OpenAPI Specification file.
 ## Sample Extract Files
 
 **Extract files with Contract Data Information:**
+* Click to view <a href="v1/Contract_Award_Public_Extract_20261209.zip">Public Daily Extract File</a>
+* Click to view <a href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public Daily Extract File</a>
 
-* [Public Daily Extract File](http://test)
-* [Non-Public Daily Extract File](http://test)
 
 <p><small><a href="#">Back to top</a></small></p>
 
