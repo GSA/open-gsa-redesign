@@ -176,86 +176,89 @@ The Extracts Download API offers several optional search parameters.
 <th style="background-color: #f1f1f1;"><b>Parameter Name</b></th>
 <th style="background-color: #f1f1f1;"><b>Description</b></th>
 </tr>
-<tr>
-<td>api_key</td>
-<td>Required to identify and validate API users and their role-based access.<br />
-</td>
-<td>fileName</td>
-<td>Must be used on its own. Allows users to provide the extract file name. Example: `Contract_Award_Public_Extract_20261027.ZIP`.<br />
-</td>
-</td>
-<td>fileType</td>
-<td>Must be used if fileName is not specified. Permitted value: `CONTRACT`. <br />
-</td>
-</td>
-<td>sensitivity</td>
-<td>Must not be used with fileName. Default: `PUBLIC`. Permitted values: `PUBLIC`, `NON-PUBLIC`.<br />
-</td>
-</td>
-<td>frequency</td>
-<td>Specifies the extract frequency. Default: `DAILY`. Permitted value: `DAILY`. <br />
-</td> 
-</td>
-<td>charset</td>
-<td>Specifies the extract character set. Default: `ASCII`. Permitted values: `ASCII`, `UTF8`, `UTF-8`. Not applicable to the CONTRACT file type. <br />
-</td> 
-<td>date</td>
-<td>Specifies the extract date. Format: `MM/DD/YYYY`. Default: most recent date. Example: `10/27/2026`. <br />
-</td> 
-<td>version</td>
-<td>Specifies the extract version. Default: `V1`. Permitted value: `V1`. <br />
-</td>   
-</tr>  
+  <tr>
+    <td>api_key</td>
+    <td>Required to identify and validate API users and their role-based access.</td>
+  </tr>
+  <tr>
+    <td>fileName</td>
+    <td>Must be used on its own. Allows users to provide the extract file name. Example: <code>Contract_Award_Public_Extract_20261027.ZIP</code>.</td>
+  </tr>
+  <tr>
+    <td>fileType</td>
+    <td>Must be used if fileName is not specified. Permitted value: <code>CONTRACT</code>.</td>
+  </tr>
+  <tr>
+    <td>sensitivity</td>
+    <td>Must not be used with fileName. Default: <code>PUBLIC</code>. Permitted values: <code>PUBLIC</code>, <code>NON-PUBLIC</code>.</td>
+  </tr>
+  <tr>
+    <td>frequency</td>
+    <td>Specifies the extract frequency. Default: <code>DAILY</code>. Permitted value: <code>DAILY</code>.</td>
+  </tr>
+  <tr>
+    <td>charset</td>
+    <td>Specifies the extract character set. Default: <code>ASCII</code>. Permitted values: <code>ASCII</code>, <code>UTF8</code>, <code>UTF-8</code>. Not applicable to the CONTRACT file type.</td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td>Specifies the extract date. Format: <code>MM/DD/YYYY</code>. Default: most recent date. Example: <code>10/27/2026</code>.</td>
+  </tr>
+  <tr>
+    <td>version</td>
+    <td>Specifies the extract version. Default: <code>V1</code>. Permitted value: <code>V1</code>.</td>
+  </tr>
 </table>
 </details>
 
 <details>
-<summary><strong>Extract Mapping Document and Layouts</strong></summary>
-
-<li><b>Please refer to the following:</b></li>
-<ul>
-<li><b>Public extract layout:</b><br> 
-<a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Public_Extract_20261209.zip">Public extract layout</a><br>
-</li>
-<li><b>Non-Public extract layout:</b><br> 
-<a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public extract layout</a><br>
-</li>
-</ul>
-
+  <summary><strong>Extract Mapping Document and Layouts</strong></summary>
+  <p>Please refer to the following:</p>
+  <ul>
+    <li><a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Public_Extract_20261209.zip">Public extract layout</a></li>
+    <li><a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public extract layout</a></li>
+  </ul>
 </details>
 
 <details>
 <summary><strong>Sample Extract File Names</strong></summary>
 <ul>
-<li><b>Public Extract files:</b></li>
-<ul> 
-  <li>Contract_Award_Public_Extract_20261027.ZIP</li>
-</ul>
-<li><b>Non-Public Extract files:</b></li>
-<ul> 
-  <li>Contract_Award_Non_Public_Extract_20261027.ZIP</li>
+<li><b>Public Extract files:</b>
+  <ul>
+    <li>Contract_Award_Public_Extract_20261027.ZIP</li>
+  </ul>
+</li>
+<li><b>Non-Public Extract files:</b>
+  <ul>
+    <li>Contract_Award_Non_Public_Extract_20261027.ZIP</li>
+  </ul>
+</li>
 </ul>
 </details>
 
 <details>
 <summary><strong>Extract Download API Sample Requests</strong></summary>
 <ul>
-<li><b>Public Extract - By File Name:</b></li>
-<ul> 
-  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Public_Extract_20261027.ZIP</li>
-</ul>
-<li><b>Public Extract - By Parameters:</b></li>
-<ul> 
-  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=PUBLIC&frequency=DAILY</li>
-</ul>
-<li><b>Non-Public Extract - By File Name:</b></li>
-<ul> 
-  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Non_Public_Extract_20261027.ZIP</li>
-</ul>
-<li><b>Non-Public Extract - By Parameters:</b></li>
-<ul> 
-  <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=NON-PUBLIC&date=10/27/2026</li>
-</ul>
+<li><b>Public Extract - By File Name:</b>
+  <ul>
+    <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Public_Extract_20261027.ZIP</li>
+  </ul>
+</li>
+<li><b>Public Extract - By Parameters:</b>
+  <ul>
+    <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=PUBLIC&frequency=DAILY</li>
+  </ul>
+</li>
+<li><b>Non-Public Extract - By File Name:</b>
+  <ul>
+    <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileName=Contract_Award_Non_Public_Extract_20261027.ZIP</li>
+  </ul>
+</li>
+<li><b>Non-Public Extract - By Parameters:</b>
+  <ul>
+    <li>https://api.sam.gov/data-services/v1/extracts?api_key={API_KEY}&fileType=CONTRACT&sensitivity=NON-PUBLIC&date=10/27/2026</li>
+  </ul>
+</li>
 </ul>
 </details>
 
@@ -263,7 +266,7 @@ The Extracts Download API offers several optional search parameters.
 
 ## OpenAPI Specification File
 You can view the full details of this API's in the OpenAPI Specification file available here:<br>
-<a href="v1/openapi.yaml">Open API specification file for the Contract Award Extracts API</a
+<a href="v1/openapi.yaml">Open API specification file for the Contract Award Extracts API</a>
 <p><small><a href="#">Back to top</a></small></p>
 
 ## Sample Extract Files
