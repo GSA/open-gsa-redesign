@@ -7,15 +7,15 @@ banner-heading: SAM.gov Contract Awards Extracts
 
 ## Overview
 
-The Contract Award Extracts Download API allows users to request Public and Non-Public extracts, based on the Department of the user account and through several optional request parameters.
+The Contract Awards Extract Download API allows users to request Public and Non-Public extracts, based on the Department of the user account and through several optional request parameters.
 
-**Public Contract Award Extracts:**
+**Public Contract Awards Extract:**
 
-The Public Contract Award Extract constitutes the Revealed Contract Award data Modified or Revealed on a given day. Revealed Contract Award data includes contracts that were either funded or awarded by a Civilian Subtier, as well as contracts funded and awarded by DoW, provided the Date Signed is at least 90 days prior to today's date.
+The Public Contract Awards Extract constitutes the Revealed Contract Award data Modified or Revealed on a given day. Revealed Contract Award data includes contracts that were either funded or awarded by a Civilian Subtier, as well as contracts funded and awarded by DoW, provided the Date Signed is at least 90 days prior to today's date.
 
-**Non-Public Contract Award Extracts:**
+**Non-Public Contract Awards Extract:**
 
-The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Contract Award data Modified on a given day. Unrevealed data consists of all revealed contracts, plus DoW contracts that were funded and awarded with a Date Signed less than 90 days prior to today.
+The Non-Public Contract Awards Extract constitutes the Revealed and Unrevealed Contract Award data Modified on a given day. Unrevealed data consists of all revealed contracts, plus DoW contracts that were funded and awarded with a Date Signed less than 90 days prior to today.
 
 ### Extract Calendar
 
@@ -203,15 +203,6 @@ The Extracts Download API offers several optional search parameters.
 </details>
 
 <details>
-  <summary><strong>Extract Mapping Document and Layouts</strong></summary>
-  <p>Please refer to the following:</p>
-  <ul>
-    <li><a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Public_Extract_20261209.zip">Public extract layout</a></li>
-    <li><a target="_blank" rel="noopener noreferrer" href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public extract layout</a></li>
-  </ul>
-</details>
-
-<details>
 <summary><strong>Sample Extract File Names</strong></summary>
 <ul>
 <li><b>Public Extract files:</b>
@@ -257,14 +248,14 @@ The Extracts Download API offers several optional search parameters.
 
 ## OpenAPI Specification File
 You can view the full details of this API's in the OpenAPI Specification file available here:<br>
-<a href="v1/openapi.yaml">Open API specification file for the Contract Award Extracts API</a>
+<a href="v1/openapi.yaml">Open API specification file for the Contract Awards Extract API</a>
 <p><small><a href="#">Back to top</a></small></p>
 
 ## Sample Extract Files
 
 **Extract files with Contract Data Information:**
-* Click to view <a href="v1/Contract_Award_Public_Extract_20261209.zip">Public Daily Extract File</a>
-* Click to view <a href="v1/Contract_Award_Non_Public_Extract_20261209.zip">Non-Public Daily Extract File</a>
+* Click to view <a href="v1/Contract_Award_Public_Extract_20261215.zip">Public Daily Extract File</a>
+* Click to view <a href="v1/Contract_Award_Non_Public_Extract_20261215.zip">Non-Public Daily Extract File</a>
 
 
 <p><small><a href="#">Back to top</a></small></p>
