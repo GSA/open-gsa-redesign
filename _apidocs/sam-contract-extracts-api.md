@@ -103,33 +103,27 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
 <p><small><a href="#">Back to top</a></small></p>
 
 ## Getting Started
-
 ### API endpoints
 
 **Production:**
-
 * https://api.sam.gov/data-services/v1/extracts?api_key=
 * https://api.sam.gov/data-services/v1/extracts?
 
 **Alpha:**
-
 * https://api-alpha.sam.gov/data-services/v1/extracts?api_key=
 * https://api-alpha.sam.gov/data-services/v1/extracts?
 
 ### User Requirements
 
 **To access Public extracts:**
-
 * Users must have a non-Federal/Federal Individual (Personal) account and the respective API Key, or a non-Federal/Federal System Account with the respective API Key in SAM.gov.
 * Users can make GET calls using any browser or a RESTful API client such as Postman.
 
 **To access Non-Public extracts:**
-
 * Users must have a Federal Individual (Personal) account associated with the Department of War and the respective API Key, or a Federal System Account associated with the Department of War with the respective API Key in SAM.gov.
 * Users can make GET calls using any browser or a RESTful API client such as Postman.
 
 ### Individual (Personal) Accounts
-
 * SAM.gov Federal or non-Federal registered users must obtain the API Key from the [SAM.gov Account Details](https://sam.gov/workspace/profile/account-details) page using the field "Public API Key".
 
   ![API Key Eye Icon](v1/EYE_IMAGE.JPG)
@@ -137,14 +131,12 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
 * Click the "Eye" icon, enter the one-time password sent to the email address associated with the registered account, and select "Submit" to display the API Key.
 
 ### System Accounts
-
 * SAM.gov non-Federal registered users must request a System Account. If their registration and request criteria are satisfied, the "System Accounts" widget will be available on their SAM.gov Workspace page.
 * SAM.gov Federal registered users must contact their CCB representatives to obtain the "System Accounts" widget.
 * Users must create their System Account using the widget and obtain approval.
 * Users must set the password for the System Account.
 * After completing these steps, users will see a section for retrieving the API Key. The password must be entered to retrieve the key.
 * System Accounts must satisfy the following criteria:
-
   * **System Information**
     * Unique System ID: The System Account ID
   * **Permissions**
@@ -166,7 +158,6 @@ The Non-Public Contract Award Extract constitutes the Revealed and Unrevealed Co
 | Federal System user | System account API key | 10,000 requests/day |
 
 ## API Description
-
 <details>
 <summary><strong>Query String Parameters</strong></summary>
 
