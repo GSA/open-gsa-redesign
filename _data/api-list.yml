@@ -46,6 +46,8 @@
 - title: SAM.gov Contract Awards API
   description: API to retrieve list of contracts from SAM.gov using various searchable parameters.
   url: https://open.gsa.gov/api/contract-awards/
+- title: SAM.gov Contract Awards Extract
+  description: API to retrieve the Contract Awards Extract using various searchable parameters or file name.
 - title: SAM.gov Entity Management API
   description: API to retrieve Entity detail information from SAM.gov using various searchable parameters.
   url: https://open.gsa.gov/api/entity-api/
