@@ -1,6 +1,6 @@
 ---
-title: SAM.gov Contract Awards Extracts
-banner-heading: SAM.gov Contract Awards Extracts
+title: SAM.gov Contract Awards Extract
+banner-heading: SAM.gov Contract Awards Extract
 ---
 <!--<link rel="stylesheet" type="text/css" href="../../assets/swaggerui-dist/swagger-ui.css" >-->
 <!--<link rel="stylesheet" type="text/css" href="../../assets/swaggerui-dist/custom.css" >-->
